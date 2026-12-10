@@ -21,6 +21,13 @@ This repo is a visual record of the work: hand-drawn data models, SQL written an
 | [09-excel-pivotchart.jpg](09-excel-pivotchart.jpg) | Excel PivotChart — Qty by Product Category |
 | [10-handwritten-stats.jpg](10-handwritten-stats.jpg) | Statistics worked out by hand — skewness, coefficient of variation, outliers |
 
+## ERD study board — 4 July 2026
+
+A full Excalidraw whiteboard from the start of the program: the four steps (requirement file → ERD → mapping → DB implementation), attribute types (simple / composite / multi-valued / derived), weak entities, and 1:1, 1:M, M:M, ternary and self-relationships — with the Student/Course and Employee/Department examples worked out as tables.
+
+- [erd-study-board-2026-07-04.excalidraw](erd-study-board-2026-07-04.excalidraw) — open it in [Excalidraw](https://excalidraw.com) to view or edit
+- [erd-study-board-2026-07-04.png](erd-study-board-2026-07-04.png) — exported image of the board
+
 ## What I can do now
 
 Take raw data, model it, clean it, and turn it into something a manager can decide from — in SQL Server, Power BI, and Excel, with DAX and AI agents wired into the workflow.
